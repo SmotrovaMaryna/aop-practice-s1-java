@@ -4,7 +4,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 // https://leetcode.com/problems/fizz-buzz/
-
+class Solution {
+    public List<String> fizzBuzz(int n) {
 List<String> res = new ArrayList<>();
          for (int i = 1; i <= n; i++) {
              if (i % 15 == 0) res.add("FizzBuzz");
