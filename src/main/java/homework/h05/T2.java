@@ -3,12 +3,12 @@ package homework.h05;
 import java.util.Arrays;
 
 // https://leetcode.com/problems/squares-of-a-sorted-array/
-class Solution {
-    public int[] sortedSquares(int[] nums) {
-        for (int i = 0; i < nums.length; i++) {
-            nums[i] = nums[i] * nums[i];
-        }
-        Arrays.sort(nums);
-        return nums;
+class SolutionT2 {
+  public int[] sortedSquares(int[] nums) {
+    for (int i = 0; i < nums.length; i++) {
+      nums[i] = nums[i] * nums[i];
     }
+    Arrays.sort(nums);
+    return nums;
+  }
 }
