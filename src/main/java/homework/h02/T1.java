@@ -1,7 +1,7 @@
 package homework.h02;
 
 // https://leetcode.com/problems/add-digits/
-class Solution {
+public class T1 {
   public int addDigits(int num) {
     while (num >= 10) {
       int sum = 0;
