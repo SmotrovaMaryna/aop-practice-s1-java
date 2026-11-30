@@ -1,5 +1,10 @@
 package homework.h01;
-
-// advanced
-// https://leetcode.com/problems/rectangle-area/
-public class T2 {}
+// https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/
+class Solution {
+    public int countOdds(int low, int high) {
+        if (low % 2 == 0 && high % 2 == 0) {
+            return (high - low) / 2;
+        }
+        return (high - low) / 2 + 1;
+    }
+}
