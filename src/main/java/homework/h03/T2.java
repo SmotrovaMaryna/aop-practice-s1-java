@@ -1,7 +1,7 @@
 package homework.h03;
 
 // https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/
-class SolutionT2 {
+public class T2 {
   public int differenceOfSums(int n, int m) {
     int num1 = 0;
     int num2 = 0;

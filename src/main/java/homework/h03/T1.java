@@ -1,7 +1,7 @@
 package homework.h03;
 
 // https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/
-class Solution {
+public class T1 {
   public double average(int[] salary) {
     double sum = 0;
     int min = salary[0];
